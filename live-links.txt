@@ -1,27 +1,22 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.144:19999#IT-202.50.253.144
-hysteria2://9ee33b58-056f-403a-bca7-4949d8fd0e36@de.masikvpn.lol:443?alpn=h3&fp=chrome&sni=buketmoi.online#4Nika-6f19f057c9
-hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?fp=firefox&sni=se-reserv.alderfield.apruxdomain.xyz#🇸🇪 https://t.me/ConfigsDuke HYSTERIA2-SE
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it5734.shopingggg.ir:19999#IT 🇮🇹 | @Raydikalx | DF9DAC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#IT-202.50.253.63
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
-ss://adef9c8a-7d40-45c6-86a5-83aa26990e25@nl.alpheratzz.org:8443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v2-6b128932.vmagnum.win#@ConfigV2RayNG
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪[openproxylist.com] trojan-DE
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.126:19999#IT-202.50.253.126
-ss://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.164:443?security=reality&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&sid=8bb8b79f1b956c75&fp=chrome&sni=ea3933t.fi1.h1clayd.click&type=tcp&headerType=none&path=%2F#_荷兰 (10)
-ss://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&encryption=none&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.msftconnecttest.com&sid=3e58f1cd0d95a553#@meliproxyy
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#IT-202.50.253.18
-ss://ea3c32ff-8f23-4cde-b6ff-beed320fba82@185.151.241.227:2090?mode=gun&security=reality&encryption=none&pbk=khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ&fp=chrome&type=grpc&serviceName=cas-gb&sni=studio.lindenmark-studio.de&sid=60cfa5be#🇷🇺240592
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#IT-202.50.253.27
-hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@201.24.51.186:443?fp=firefox&sni=ru12.abyssguard.online#🇷🇺 https://t.me/ConfigsDuke HYSTERIA2-RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#IT-202.50.253.45
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.128:19999#IT-202.50.253.128
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#IT-202.50.253.36
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#IT-202.50.253.81
+hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?fp=firefox&sni=se-reserv.alderfield.apruxdomain.xyz#🇸🇪 https://t.me/ConfigsDuke HYSTERIA2-SE
+anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&insecure=1#🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.144:19999#IT-202.50.253.144
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#IT-202.50.253.27
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.92:19999#IT-202.50.253.92
+ss://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?security=reality&type=grpc&mode=gun&serviceName=99f2107b03f8&packetEncoding=none&sni=0592efg.us8.h1clayd.click&fp=edge&sid=bd8f712209a9c283&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk#🇺🇸 机场推荐:dafei.de 美国 32
+ss://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?headerType=none&flow=xtls-rprx-vision&encryption=none&fp=firefox&sid=a712c20c9ae9fc24&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&type=tcp&security=reality&sni=e9cc2et.se-p1.hopnode.icu#🇪🇪240442 | ⚡️Telegram = t.me/LonUp_M
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#IT-202.50.253.72
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#IT-202.50.253.90
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.117:19999#IT-202.50.253.117
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#IT-202.50.253.45
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.137:19999#IT-202.50.253.137
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#IT-202.50.253.54
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#IT-202.50.253.63
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#IT-202.50.253.81
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#IT-202.50.253.36
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.92:19999#IT-202.50.253.92
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.126:19999#IT-202.50.253.126
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#IT-202.50.253.18
