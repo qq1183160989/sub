@@ -1,21 +1,13 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.88.63:19999#瑞典 | SWE #1 2
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.137:19999#IT-202.50.253.137
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.180:19999#DE-151.242.31.180-0672
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.189:19999#🏳[openproxylist.com] ss-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.9:19999#🏳[openproxylist.com] ss-
-vless://03d92e9d-fded-4cde-85a8-619bec6cfe1c@187.55.160.118:443?encryption=none&type=grpc&security=tls&serviceName=c8x3crmft37rre36&sni=quartz-nook.cdn.cachefleet.com&fp=qq#4FreeIran-8b50801cc5
-vless://de0cd37f-7c0e-4db7-ae44-d79e7f5aa3b1@177.202.94.1:443?security=reality&fp=firefox&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&sni=1.1.1.1#🇬🇧 https://t.me/ConfigsDuke VLESS-GB
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@66.154.108.187:443?fp=chrome&host=v5-4b5.pages.dev&path=%2F&security=tls&sni=v5-4b5.pages.dev&type=ws#4Kian-f5e3baa255
-vless://a29ca7fc-725e-4210-b933-526a211e57bd@187.55.160.57:443?encryption=none&security=tls&sni=dune-vale.cdn.cachefleet.com&fp=qq&type=grpc&serviceName=yjeyys0xs3d98qcd#4Kian-0847342699
-vless://0d8c7fde-f845-4cdf-b585-51e007998fd9@179.236.128.7:8443?sni=cli3495.de2-vk6.wcloud.su&alpn=h2&type=grpc&serviceName=grpc&fp=firefox&security=tls#🇩🇪 德国 | DEU 4
+vless://ca416814-a49f-4994-8558-b0475df6b217@nl132.tcpdoor.net:443?encryption=none&security=tls&sni=nl132.tcpdoor.net&fp=firefox&type=ws&path=%2Fws&packetEncoding=xudp#🇳🇱|NL|@wxgqlfx|130
 ss://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?encryption=none&security=reality&sni=c3c488t.de27.hopnode.icu&fp=chrome&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&type=tcp&headerType=none#IL【高速节点：https://vip.a3f.xyz】29
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#IT-202.50.253.72
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#IT-202.50.253.90
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.117:19999#IT-202.50.253.117
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#IT-202.50.253.45
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.137:19999#IT-202.50.253.137
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#IT-202.50.253.54
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#IT-202.50.253.27
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.126:19999#IT-202.50.253.126
