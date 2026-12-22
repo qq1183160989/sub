@@ -1,32 +1,15 @@
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=docs.microsoft.com&servername=docs.microsoft.com&insecure=1&x_toolall_mihomo=true&udp=1#🇹🇼 台湾 03
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.36:19999#🇺🇸 | @WhiteDNS | US2085|2.2MB/s|DNSOK|GPT⁺-US
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.254.207.124:443#4Kian-1aa6764818
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?type=grpc&serviceName=5b79e8a94241&security=reality&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&fp=firefox&sni=15b171g.nl7.h1clayd.click#4Kian-1b27503eab
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.9:19999#🇨🇦 | @WhiteDNS | CA198|3.0MB/s|DNSOK|GPT⁺-CA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.178:40410?flow=xtls-rprx-vision&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&security=reality&sid=d24288ca&sni=explore.amd.com&type=tcp#[OpenRay] 🇺🇸US-1004
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.81:19999#🇩🇪 | @WhiteDNS | DE515|7.0MB/s|DNSOK|GPT⁺-DE
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.90:19999#🇩🇪[openproxylist.com]
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.122.130.27:19999#🇬🇧[openproxylist.com]
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.18:19999#🇩🇪DE-🚀@VPNine1
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&insecure=1#🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.122.130.18:19999#🇬🇧[openproxylist.com] ss-GB
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.88.63:19999#瑞典 | SWE #1 2
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.137:19999#IT-202.50.253.137
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.27:19999#🇲🇽[openproxylist.com]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.180:19999#DE-151.242.31.180-0672
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.189:19999#🏳[openproxylist.com] ss-
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.20.9:19999#🏳[openproxylist.com] ss-
-vless://55bd4521-3f45-4749-9855-6f37d0140984@ec5a2bg.es2.hopnode.icu:443?type=grpc&security=reality&fp=chrome&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&sni=ec5a2bg.es2.hopnode.icu&serviceName=fbff9296e4c2#🌐 https://t.me/ConfigsDuke VLESS-XX
-ss://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?security=reality&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&fp=chrome&sni=5d0319t.nl7.h1clayd.click&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click&path=%2F#IL【高速节点：https://vip.a3f.xyz】13
-ss://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&fp=safari&packet-encoding=xudp&sni=76574ct.nl8.h1clayd.click&type=tcp&headerType=none&host=76574ct.nl8.h1clayd.click&path=%2F#IL【高速节点：https://vip.a3f.xyz】15
+vless://03d92e9d-fded-4cde-85a8-619bec6cfe1c@187.55.160.118:443?encryption=none&type=grpc&security=tls&serviceName=c8x3crmft37rre36&sni=quartz-nook.cdn.cachefleet.com&fp=qq#4FreeIran-8b50801cc5
 vless://de0cd37f-7c0e-4db7-ae44-d79e7f5aa3b1@177.202.94.1:443?security=reality&fp=firefox&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&sni=1.1.1.1#🇬🇧 https://t.me/ConfigsDuke VLESS-GB
-ss://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#MTMVPN-103
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪[openproxylist.com] trojan-DE
-vless://593faca2-350c-456c-bcc9-526c2683330f@2.144.27.94:443?security=reality&type=tcp&sni=www.apple.com&fp=firefox&flow=xtls-rprx-vision&sid=f70e15&pbk=TEOgFGXv63laHeCNAZ6P4c9NPTCBIztKC-nmvgTnNEM#🇩🇪 | @WhiteDNS | DE570|1.2MB/s|DNSOK|GPT⁺-DE
-vless://b6f2f614-c456-489d-9560-c58f0e2c07cb@svnport.etsal1.sbs:9090?encryption=none&security=reality&sni=www.jetbrains.com&fp=chrome&pbk=KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k&sid=6479e7998e395eb9&type=tcp&headerType=none#@meliproxyy
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=docs.microsoft.com&fp=chrome&insecure=1&udp=1#🇭🇰 香港 05
-vless://5ccdd217-64b3-4db0-a469-670d591b5318@45.15.178.98:443?path=%2Fv3rbuify.yinte.ir.shop.com%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=GeRmAnY.sHaYaNsoFTstORe.iR&fp=chrome&type=ws&allowInsecure=0&sni=GeRmAnY.sHaYaNsoFTstORe.iR#filembad-238
-ss://640943ce-18c9-4136-bc26-edd525292e1a@relieved-alexia-voice-google-7eb68f94.koyeb.app:443?security=tls&type=ws&path=%2Fvless&host=relieved-alexia-voice-google-7eb68f94.koyeb.app&packetEncoding=xudp&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app&fp=chrome&encryption=none#🇩🇪 机场推荐:dafei.de 德国 159
-vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@lists.soloramtin.cyou:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.foxsports.com&fp=chrome&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&sid=91af08b1ce1f&type=tcp&headerType=none&host=v2rayNplus--v2rayNplus--v2rayNplus--#[14084][GB][0][VLESS][None][ext_raw.githubusercontent.com][2026-09-22][2026-09-22 02:09]
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.133:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#ProxyPool | 🇨🇦 加拿大 | CAN 2
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@66.154.108.187:443?fp=chrome&host=v5-4b5.pages.dev&path=%2F&security=tls&sni=v5-4b5.pages.dev&type=ws#4Kian-f5e3baa255
+vless://a29ca7fc-725e-4210-b933-526a211e57bd@187.55.160.57:443?encryption=none&security=tls&sni=dune-vale.cdn.cachefleet.com&fp=qq&type=grpc&serviceName=yjeyys0xs3d98qcd#4Kian-0847342699
+vless://0d8c7fde-f845-4cdf-b585-51e007998fd9@179.236.128.7:8443?sni=cli3495.de2-vk6.wcloud.su&alpn=h2&type=grpc&serviceName=grpc&fp=firefox&security=tls#🇩🇪 德国 | DEU 4
+ss://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?encryption=none&security=reality&sni=c3c488t.de27.hopnode.icu&fp=chrome&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&type=tcp&headerType=none#IL【高速节点：https://vip.a3f.xyz】29
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#IT-202.50.253.72
