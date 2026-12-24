@@ -1,14 +1,8 @@
-vless://2500e602-671c-4654-a602-c518b7282167@104.18.37.116:8080?security=none&type=ws&path=%2F&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&packetEncoding=xudp#🇺🇸US_1556
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#🇬🇧 https://t.me/ConfigsDuke SS-GB
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvRUl3cXZ5NldmYlE2WXplNElPYl8xNlUtb2JSV1k2dw==@65.109.214.14:3036#FI 🇫🇮 | @Raydikalx | 3394B4
-vless://5a193882-3672-41cc-aef9-bb69bf6fa353@82.24.154.174:443?type=grpc&security=reality&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&sni=e62810g.de37.kettlemoor.icu&serviceName=f96e79dee0d2#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
-vless://458452b1-c997-406f-9c14-d71790d9e7f0@67.159.6.180:443?security=tls&sni=portal.noordeno.space&alpn=h2&fp=firefox&type=grpc&serviceName=3e99d50d5740985d#4Mohsen-d7ed8d039c
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.88:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CH 🇨🇭 | @Raydikalx | F2F7C7
-vless://5a193882-3672-41cc-aef9-bb69bf6fa353@e62810g.de37.kettlemoor.icu:443?type=grpc&security=reality&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&sni=e62810g.de37.kettlemoor.icu&serviceName=f96e79dee0d2&spx=/#🌐 https://t.me/ConfigsDuke VLESS-XX
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@151.123.187.190:443?flow=xtls-rprx-vision&security=reality&sni=al02.importmsk.org&fp=chrome&pbk=tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=raw&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&encryption=none#US 🇺🇸 | @Raydikalx | A1E329
-vless://d6b80449-6d23-40cf-9308-77613f9c765a@109.66.98.243:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&sni=59200et.es2.marrowby.pics#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
-vless://ca416814-a49f-4994-8558-b0475df6b217@nl132.tcpdoor.net:443?encryption=none&security=tls&sni=nl132.tcpdoor.net&fp=firefox&type=ws&path=%2Fws&packetEncoding=xudp#🇳🇱|NL|@wxgqlfx|130
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.79:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#US 🇺🇸 | @Raydikalx | 7C2E47
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4bmNWN3U3STlkNFJIMjJ0R3ZfY2lzaml0WGV6ODAwMw==@13.140.198.99:7341#🌐سرور 15 | Dey-03| MTSRVRS
+ss://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#@V2ray_Collector
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.119.143.9:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#PH 🇵🇭 | @Raydikalx | 7C6448
+vless://67289a8d-0af5-40cb-84ba-8574bf65650e@de-tube-02.wl-hub.stre4m.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mother-earth.fyi&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&fp=firefox#4Kian-9f9887daed
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
