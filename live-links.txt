@@ -1,22 +1,14 @@
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=docs.microsoft.com&servername=docs.microsoft.com&insecure=1&x_toolall_mihomo=true&udp=1#🇹🇼 台湾 03
+vless://2500e602-671c-4654-a602-c518b7282167@104.18.37.116:8080?security=none&type=ws&path=%2F&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&packetEncoding=xudp#🇺🇸US_1556
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#🇬🇧 https://t.me/ConfigsDuke SS-GB
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.90:19999#🇸🇪 | @WhiteDNS | SE112|5.4MB/s|DNSOK|GPT⁺-SE
-vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@cli3199.gb2-dkads.wcloud.su:8443?type=grpc&security=tls&fp=firefox&sni=cli3199.gb2-dkads.wcloud.su&mode=gun&serviceName=grpc#🌐 https://t.me/ConfigsDuke VLESS-XX
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.65:19999#🇮🇹 | @WhiteDNS | IT156|7.3MB/s|DNSOK|GPT⁺-IT
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvRUl3cXZ5NldmYlE2WXplNElPYl8xNlUtb2JSV1k2dw==@65.109.214.14:3036#FI 🇫🇮 | @Raydikalx | 3394B4
 vless://5a193882-3672-41cc-aef9-bb69bf6fa353@82.24.154.174:443?type=grpc&security=reality&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&sni=e62810g.de37.kettlemoor.icu&serviceName=f96e79dee0d2#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
-vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#🇺🇸 https://t.me/ConfigsDuke VLESS-US
-vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru16.net:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=app.streamru16.net&fp=firefox#4FreeIran-f51914e22b
+vless://458452b1-c997-406f-9c14-d71790d9e7f0@67.159.6.180:443?security=tls&sni=portal.noordeno.space&alpn=h2&fp=firefox&type=grpc&serviceName=3e99d50d5740985d#4Mohsen-d7ed8d039c
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.88:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CH 🇨🇭 | @Raydikalx | F2F7C7
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪[openproxylist.com] trojan-DE
-vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?encryption=none&type=tcp&security=reality&sni=aws.amazon.com&fp=firefox&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f#[OpenRay] 🇹🇷TR-17
+vless://5a193882-3672-41cc-aef9-bb69bf6fa353@e62810g.de37.kettlemoor.icu:443?type=grpc&security=reality&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&sni=e62810g.de37.kettlemoor.icu&serviceName=f96e79dee0d2&spx=/#🌐 https://t.me/ConfigsDuke VLESS-XX
+vless://507138da-7e9c-45e5-b72c-2afacab290a5@151.123.187.190:443?flow=xtls-rprx-vision&security=reality&sni=al02.importmsk.org&fp=chrome&pbk=tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
 vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=raw&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&encryption=none#US 🇺🇸 | @Raydikalx | A1E329
+vless://d6b80449-6d23-40cf-9308-77613f9c765a@109.66.98.243:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&sni=59200et.es2.marrowby.pics#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
 vless://ca416814-a49f-4994-8558-b0475df6b217@nl132.tcpdoor.net:443?encryption=none&security=tls&sni=nl132.tcpdoor.net&fp=firefox&type=ws&path=%2Fws&packetEncoding=xudp#🇳🇱|NL|@wxgqlfx|130
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=docs.microsoft.com&fp=chrome&insecure=1&udp=1#🇭🇰 香港 05
-ss://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=chrome&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&path=%2F#_波兰
-vless://3f66a75b-bea0-4ff7-9f3e-292186dea758@112.121.184.194:10002?security=reality&fp=firefox&pbk=Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE&sid=9c131dce&sni=cloudflare.com#🇺🇸 https://t.me/ConfigsDuke VLESS-US
-vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&pbk=yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw&sid=3893b2c91ed5b2e3&fp=firefox&type=tcp#4Kian-b6882bbad5
-ss://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?security=reality&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&fp=safari&packet-encoding=xudp&sni=76574ct.nl8.h1clayd.click&type=tcp&headerType=none&host=76574ct.nl8.h1clayd.click&path=%2F#IL【高速节点：https://vip.a3f.xyz】15
-vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@171.22.136.144:443?security=reality&flow=xtls-rprx-vision&sni=www.foxsports.com&type=tcp&fp=chrome&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&sid=91af08b1ce1f#🇷🇺 https://t.me/ConfigsDuke VLESS-RU
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
