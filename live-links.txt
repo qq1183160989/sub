@@ -1,31 +1,6 @@
-hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@187.54.13.69:8443?sni=se02.static-s3.org&insecure=0#SE 🇸🇪 | @Raydikalx | 05D138
-vless://645710cd-317d-420b-bb07-db6620cc65d0@87.232.116.50:443?encryption=none&security=tls&serviceName=67h2o3erm0t9imsj&sni=7sc8q8kwlv0z9d5h.cdn.cachefleet.com&type=grpc&fp=ios#🇨🇿|CZ|@wxgqlfx|67
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.208.48.9:19999#🇺🇸 美国 | USA #18
-vless://645710cd-317d-420b-bb07-db6620cc65d0@201.10.76.172:443?encryption=none&security=tls&serviceName=67h2o3erm0t9imsj&sni=7sc8q8kwlv0z9d5h.cdn.cachefleet.com&type=grpc&fp=edge#🇺🇸|US|@wxgqlfx|84
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.112:19999#🇺🇸 US #15405 | t.me/V2XCore 🚀
 vless://6ef0be70-f97a-449e-8172-3e7b81b65747@82.41.162.246:443?type=grpc&security=reality&fp=firefox&pbk=McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk&sid=0962c67e1369530c&sni=de09b2g.fi-p2.safetunn.shop&serviceName=f2f5fad2c5c2#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.19.54.182:2096?fp=chrome&host=sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev&path=/&security=tls&sni=sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev&type=ws#[OpenRay] 🌐XX-467
-hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@204.115.18.151:8443?insecure=1&sni=hk01.static-s3.org#🇭🇰 HK #22545 | @V2XCore 💎
-vless://ce09950f-f260-552f-bad7-ce447067738a@us.tofreedom.ru:443?security=tls&encryption=none&sni=us.tofreedom.ru&type=ws&path=%2Flv-ws&host=us.tofreedom.ru#4Mohsen-9d520123b2
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@141.98.41.20:443?encryption=none&security=tls&type=ws&sni=v1n3.11676767.xyz&host=v1n3.11676767.xyz&path=/picture/lessons#美国
-hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su#🌐 https://t.me/ConfigsDuke HYSTERIA2-XX
-vless://29eb7396-5092-5573-8125-5b25ffd99e92@netherlands2.tofreedom.ru:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=netherlands2.tofreedom.ru&fp=firefox&pbk=nrVlHzZT1WZ7lS-RWMrWe4jeN-Ysgw_SAc4FaSBbIR4&sid=0abbcba361e36b47&spx=%2F#4Jadi-2685e91f95
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.46.33.89:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&fp=firefox&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@84.32.215.100:443?flow=xtls-rprx-vision&security=reality&sni=ltnew.aether-runet.top&fp=firefox&pbk=vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk&sid=4fa44664f6a566d3&encryption=none&type=tcp#🇱🇹 https://t.me/ConfigsDuke VLESS-LT
-vless://67289a8d-0af5-40cb-84ba-8574bf65650e@de-tube-03.wl-hub.stre4m.net:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mother-earth.fyi&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&fp=firefox#🌐 https://t.me/ConfigsDuke VLESS-XX
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@nl.bvps.cloud:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl.bvps.cloud&pbk=GG8LuzulPcH1Jeg_fSrgbxoKhcVC6SPEYKPul1LbL1o&sid=f3641914b72ab767&fp=firefox#4Mohsen-d58912ff3b
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪[openproxylist.com] trojan-DE
-vless://c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7@63.141.128.3:8443?security=tls&sni=guy.guyubai.dpdns.org&fp=firefox&type=ws&host=guy.guyubai.dpdns.org&path=%2Fpyip%3D162.158.218.160#4Jadi-70e683195b
-vless://c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7@2.58.104.10:8443?security=tls&sni=guy.guyubai.dpdns.org&fp=firefox&type=ws&host=guy.guyubai.dpdns.org&path=%2Fpyip%3D162.158.218.160#4Jadi-0833dbc7c0
-anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=images.ctfassets.net&insecure=1&udp=1#🇭🇰 机场推荐:dafei.de 香港 04
-vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@2.26.191.54:443?flow=xtls-rprx-vision&fp=firefox&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&security=reality&sni=nl.duvalio.com#🇫🇮 https://t.me/ConfigsDuke VLESS-FI
-vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@13.143.197.5:443?flow=xtls-rprx-vision&security=tls&sni=prsv.space.done.s-keno.ru&alpn=h2%2Chttp%2F1.1&fp=firefox#🆔ar14n24b 🔒 VL--N/A ❔ XX 129ms
-vless://87f11bac-7d5a-408b-877b-5436bf9a1485@104.26.14.111:2096?security=tls&type=ws&path=%2Fnovels%2Ftorrent%2Fteacher%2Fpasargadco&host=sayna-marazazian-try3324xyzcvbsfdg.pages.dev&packetEncoding=xudp&sni=sayna-marazazian-try3324xyzcvbsfdg.pages.dev&fp=chrome#🇺🇸US_646
-vless://1d16c6e0-1bbe-435b-b661-90043fee999c@45.131.6.123:443?security=tls&type=ws&path=/Telegram-WangCai2🇨🇳&host=notls.lukongtou.eu.org&packetEncoding=xudp&sni=notls.lukongtou.eu.org&fp=chrome&encryption=none#🇳🇱 NL #1719 | t.me/V2XCore 👑
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.119.143.9:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#PH 🇵🇭 | @Raydikalx | 7C6448
-vless://506e4a91-1d05-5683-b84c-2113f673cb19@104.26.3.138:443?security=tls&fp=chrome&sni=vltj.qzz.io&type=ws&headerType=none&host=vltj.qzz.io&path=%2Fid-pusat#CF中转_1224202233
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?security=tls&type=ws&path=%2F&host=specialforces.asia&alpn=h2&sni=specialforces.asia&fp=chrome&encryption=none#🇸🇬 | @WhiteDNS | SG189|2.5MB/s|DNSOK|GPT⁺-SG
-ss://66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2@4cbbbbt.nl28.hopnode.icu:443?security=reality&encryption=none&pbk=udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ&headerType=&fp=chrome&type=tcp&sni=4cbbbbt.nl28.hopnode.icu&sid=fa70d1e471ada5da#MTMVPN-188
-vless://2b8738de-1af5-4267-b101-c05707769ed4@104.21.3.133:2053?security=tls&type=ws&path=/eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=&host=fans.liverpool.qzz.io&ed=2560&packetEncoding=xudp&alpn=http/1.1&sni=FaNs.livErpoOl.qZZ.io&fp=chrome&encryption=none#CF中转_1224202594
+vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru16.net:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=app.streamru16.net&fp=firefox#4FreeIran-f51914e22b
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
