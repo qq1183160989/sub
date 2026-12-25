@@ -1,6 +1,10 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#🇩🇪 德国 | DEU #5
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.112:19999#🇺🇸 US #15405 | t.me/V2XCore 🚀
-vless://6ef0be70-f97a-449e-8172-3e7b81b65747@82.41.162.246:443?type=grpc&security=reality&fp=firefox&pbk=McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk&sid=0962c67e1369530c&sni=de09b2g.fi-p2.safetunn.shop&serviceName=f2f5fad2c5c2#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
-vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru16.net:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=app.streamru16.net&fp=firefox#4FreeIran-f51914e22b
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@fcbda2g.ch1.h1clayd.click:443?pbk=4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk&security=reality&serviceName=e5095a920705&sid=382b3627f689eb99&sni=fcbda2g.ch1.h1clayd.click&spx=%2F&type=grpc&fp=firefox&encryption=none#🇩🇪|DE|@wxgqlfx|59
+ss://e3a5bf36-5607-4fc7-bd56-a11d335e204b@db66aft.ch1.h1clayd.click:443?encryption=none&security=reality&sni=db66aft.ch1.h1clayd.click&fp=firefox&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac&type=tcp&headerType=none#v2ray_configs_pool-456
+ss://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?encryption=none&security=reality&sni=c3c488t.de27.hopnode.icu&fp=chrome&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&sid=755b0495328ac861&type=tcp&headerType=none#IL【高速节点：https://vip.a3f.xyz】29
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?security=reality&type=grpc&mode=gun&serviceName=204adda7e3da&packetEncoding=none&sni=717252g.nl8.h1clayd.click&fp=chrome&sid=d3bd772514c87d28&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU#🇳🇱 The Netherlands, Amsterdam | [BL]
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.31.117:443?security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#🇺🇸 美国 | USA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
