@@ -1,9 +1,18 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.108.41.72:19999#🇺🇸 https://t.me/ConfigsDuke SS-US
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.213.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇨🇭 | @WhiteDNS | CH214|3.0MB/s|DNSOK|GPT⁺-CH
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.168:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#BE 🇧🇪 | @Raydikalx | 457A33
+ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.141.221.124:8388#🇭🇰HK-103.141.221.124-5053
+ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.141.221.101:8388#🇭🇰HK-103.141.221.101-5032
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#🇩🇪 德国 | DEU #5
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#🇩🇪 https://t.me/ConfigsDuke SS-DE
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.31.117:443?security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#🇺🇸 美国 | USA
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#[OpenRay] 🇷🇺RU-159
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.108.41.72:19999#🇺🇸 https://t.me/ConfigsDuke SS-US
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.18:19999#🇿🇦 | @WhiteDNS | ZA15|2.3MB/s|DNSOK|GPT⁺-ZA
+vless://5d01aab9-4daf-4d0b-b4b7-467774895419@164.138.2.35:8443?security=reality&type=tcp&sni=apple.com&fp=edge&flow=xtls-rprx-vision&sid=6ba85179e30d4fc2&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#🇬🇧 英国 02 s
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.168:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#BE 🇧🇪 | @Raydikalx | 457A33
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.160:52014?security=reality&type=raw&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#DE 🇩🇪 | @Raydikalx | 54A4FC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.78.70:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#ES 🇪🇸 | @Raydikalx | D651F3
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.160:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CH 🇨🇭 | @Raydikalx | BC3563
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.52:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#GB 🇬🇧 | @Raydikalx | 0A7E61
+vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad&sni=kz.pink-service.ru#KZ 🇰🇿 | @Raydikalx | 00D4A9
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@13.249.74.69:80?type=ws&security=none&host=ds6fb3q8fg3nh.cloudfront.net&path=%2Fput#[OpenRay] 🇺🇸US-235
+ss://3f66a75b-bea0-4ff7-9f3e-292186dea758@112.121.184.194:10002?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=firefox&sid=9c131dce&pbk=Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE#US【高速节点：https://vip.a3f.xyz】14
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
