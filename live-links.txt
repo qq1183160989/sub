@@ -1,14 +1,9 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#🇩🇪 德国 | DEU #5
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.108.41.72:19999#🇺🇸 https://t.me/ConfigsDuke SS-US
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#🇩🇪 https://t.me/ConfigsDuke SS-DE
-vless://e4fbe023-396f-4a12-aee7-7ebe84d7dac8@222.167.237.12:443?encryption=none&security=tls&sni=tansy-crest.cdn.cachefleet.com&alpn=h2&fp=qq&type=grpc&serviceName=3fa1cdac1830d911&packetEncoding=xudp#FR 🇫🇷 | @Raydikalx | 39EDA5
-vless://e4fbe023-396f-4a12-aee7-7ebe84d7dac8@135.126.85.18:443?encryption=none&security=tls&sni=quill-harbor.cdn.cachefleet.com&alpn=h2&fp=qq&type=grpc&serviceName=5562b356fd09309f&packetEncoding=xudp#DE 🇩🇪 | @Raydikalx | C2AEB3
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.213.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇨🇭 | @WhiteDNS | CH214|3.0MB/s|DNSOK|GPT⁺-CH
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@194.93.63.253:443?flow=xtls-rprx-vision&security=reality&sni=pl.bubahero.com&fp=firefox&pbk=GmZv3anSeAeHr_cMFKr-6MPLli-nyKNatnY6P3AFK00&sid=9c2378562188c3cb#4FreeIran-1f80741cb0
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.52:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#GB 🇬🇧 | @Raydikalx | 0A7E61
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.160:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CH 🇨🇭 | @Raydikalx | BC3563
-vless://8d351be1-e2af-4d0d-84d2-0238b5c3382b@jp10.mtf.llc:443?flow=xtls-rprx-vision&fp=chrome&pbk=xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag&security=reality&sid=0d05a12379880183&sni=www.softbank.jp&type=tcp#4Mohsen-03ee3f1fde
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.168:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#BE 🇧🇪 | @Raydikalx | 457A33
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#🇩🇪 https://t.me/ConfigsDuke SS-DE
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.31.117:443?security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#🇺🇸 美国 | USA
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#[OpenRay] 🇷🇺RU-159
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
