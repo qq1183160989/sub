@@ -1,10 +1,8 @@
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.97:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#[OpenRay] 🇬🇧GB-457
-ss://64e6830d-b8f2-47bf-9cf2-3145daa7d4ff@37.120.188.7:443?ed=2560&eh=Sec-WebSocket-Protocol&encryption=none&host=37.120.188.7&path=%2F&security=none&type=ws#🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 127ms
 ss://5d01aab9-4daf-4d0b-b4b7-467774895419@164.138.2.35:8443?security=reality&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2&fp=chrome&sni=apple.com&type=tcp&headerType=none&path=%2F#164.138.2.35:8443
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.192:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#@meliproxyy
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.216:19999#[OpenRay] 🇺🇸US-291
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.160:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CH 🇨🇭 | @Raydikalx | BC3563
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.232:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#[OpenRay] 🇺🇸US-453
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.52:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#GB 🇬🇧 | @Raydikalx | 0A7E61
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.78.70:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#ES 🇪🇸 | @Raydikalx | D651F3
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
