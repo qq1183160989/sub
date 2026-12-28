@@ -1,13 +1,7 @@
-ss://42c5efc2-9479-49c3-8f4a-88855427cb0c@www.hcaptcha.com:80?type=ws&host=worker3.cipek2755.workers.dev&path=/#🇺🇸US_3|1.1MB/s
-vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@de2.lalibobi.online:443?security=reality&pbk=TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE&sid=569eb4ca6edbd45f&fp=firefox&sni=rheinmode.rtxownerez.com&flow=xtls-rprx-vision#🌐 https://t.me/ConfigsDuke VLESS-XX
-vless://c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7@2.58.104.10:8443?security=tls&sni=guy.guyubai.dpdns.org&fp=firefox&type=ws&host=guy.guyubai.dpdns.org&path=%2Fpyip%3D162.158.218.160#4Jadi-0833dbc7c0
-vless://c6de86e1-b6b7-4a37-ba8c-59de0e63fbf7@63.141.128.3:8443?security=tls&sni=guy.guyubai.dpdns.org&fp=firefox&type=ws&host=guy.guyubai.dpdns.org&path=%2Fpyip%3D162.158.218.160#4Jadi-70e683195b
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.139.169:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=xudp&sni=xx.jimobenpao.com&fp=chrome#🇺🇸US_2295
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.160:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#CH 🇨🇭 | @Raydikalx | BC3563
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.192:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#@meliproxyy
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.113.47:443?path=%2F&security=tls&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#[OpenRay] 🌐XX-226
-vless://be0b86c7-0784-4f34-8776-10f8410d9220@5.180.20.205:10443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY&sid=34dcdcbf662be8f8&sni=kz1.myspeedytest.org&encryption=none&type=tcp#[OpenRay] 🇳🇱NL-198
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?security=reality&sni=15b171g.nl7.h1clayd.click&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&type=grpc&serviceName=5b79e8a94241#🇳🇱 https://t.me/ConfigsDuke VLESS-NL
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464#4FreeIran-803d91ce40
+vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?sni=202.85.53.7&type=ws&host=202.85.53.7&path=/?ed=2560fp=chrome#🇭🇰 香港 | HKG #1
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.139.169:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=xudp&sni=xx.jimobenpao.com&fp=chrome#🇺🇸US_2295
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.135:19999#IT-202.50.253.135
