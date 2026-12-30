@@ -1,7 +1,10 @@
-vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&fp=firefox&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#4Nika-7847a0eb76
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#CH 🇨🇭 | @Raydikalx | AEE306
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.133:52014?security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#@fastkanfig
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQXc2SVIxb1dYNTJTSXF2M2tRSlBsM3BPV2NCSS1aMjBGM1lwWFlzQURv@a-3f5364904830.cuivert.ir:443#4Jadi-144b780de6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.99:19999#4Mohsen-f833bd698d
+vless://a348cc34-1655-4cc0-8c31-6ab1992c7ed9@47.85.133.20:8900?security=none&type=tcp#4Nika-fd06972f5c
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@82.41.162.192:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ad3b88t.se5.h1clayd.shop&fp=firefox&pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&sid=72970fffa25bc747#GB 🇬🇧 | @Raydikalx | 97953A
+vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&fp=firefox&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#4Nika-7847a0eb76
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.133:52014?security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#@fastkanfig
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#CH 🇨🇭 | @Raydikalx | AEE306
 vless://1c5c61e1-af38-4424-a445-fe0f607de15c@13.249.74.69:80?type=ws&security=none&host=ds6fb3q8fg3nh.cloudfront.net&path=%2Fput#[OpenRay] 🇺🇸US-235
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.108:19999#IT-202.50.253.108
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT-202.50.253.99
